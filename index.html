@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QLS Shot — Góc đẹp trong một chạm</title>
+  <style>
+    :root {
+      --bg: #FCF9FA;
+      --surface: #FFFFFF;
+      --border: #ECE3E7;
+      --ink: #2A2430;
+      --muted: #6E6578;
+      --rose: #E78EA4;
+      --rose-deep: #B4536E;
+      --jade: #57B8A4;
+      --jade-deep: #2E8573;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(640px circle at 12% 10%, rgba(231, 142, 164, 0.22), transparent 62%),
+        radial-gradient(600px circle at 88% 88%, rgba(87, 184, 164, 0.20), transparent 62%),
+        var(--bg);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .logo-card {
+      width: 84px;
+      height: 84px;
+      border-radius: 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 28px rgba(180, 83, 110, 0.14);
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .logo-card svg { width: 76px; height: 76px; display: block; }
+    h1 {
+      margin: 0;
+      font-size: 2.3rem;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+    h1 .shot {
+      background: linear-gradient(110deg, var(--rose-deep), var(--jade-deep));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .tagline {
+      margin: 6px 0 0;
+      font-size: 1.08rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin: 18px 0;
+      box-shadow: 0 6px 20px rgba(42, 36, 48, 0.04);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin-top: 12px;
+    }
+    .pill-card {
+      background: #FCF9FA;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .pill-card strong {
+      display: block;
+      color: var(--jade-deep);
+      margin-bottom: 4px;
+    }
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-primary {
+      background: linear-gradient(110deg, #DC7B95, #4EA996);
+      color: #FFFFFF;
+    }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+    a.inline { color: var(--rose-deep); text-decoration: none; font-weight: 600; }
+    a.inline:hover { text-decoration: underline; }
+    footer {
+      margin-top: 36px;
+      font-size: 0.92rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="logo-card" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+          <rect x="0" y="0" width="512" height="512" rx="116" ry="116" fill="#FCF9FA"/>
+          <circle cx="256.0" cy="256.0" r="206" fill="#FCEEF2"/>
+          <path d="M92.0 176.0 V126.0 A34.0 34.0 0 0 1 126.0 92.0 H176.0" fill="none" stroke="#E78EA4" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M336.0 92.0 H386.0 A34.0 34.0 0 0 1 420.0 126.0 V176.0" fill="none" stroke="#E78EA4" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M420.0 336.0 V386.0 A34.0 34.0 0 0 1 386.0 420.0 H336.0" fill="none" stroke="#E78EA4" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M176.0 420.0 H126.0 A34.0 34.0 0 0 1 92.0 386.0 V336.0" fill="none" stroke="#E78EA4" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="256.0" cy="256.0" r="85.0" fill="#FFFFFF"/>
+          <circle cx="256.0" cy="256.0" r="96.0" fill="none" stroke="#57B8A4" stroke-width="22.0"/>
+          <path d="M208.00 264.00 A62.00 62.00 0 0 1 270.00 202.00 A38.32 38.32 0 0 1 308.32 240.32 A23.68 23.68 0 0 1 284.64 264.00 A14.64 14.64 0 0 1 270.00 249.36 A9.05 9.05 0 0 1 279.05 240.32" fill="none" stroke="#E78EA4" stroke-width="9.0" stroke-linecap="round"/>
+          <circle cx="279.05" cy="240.32" r="11" fill="#E78EA4"/>
+          <circle cx="302.0" cy="206.0" r="12" fill="#57B8A4" fill-opacity="0.28"/>
+        </svg>
+      </div>
+      <div>
+        <h1>QLS <span class="shot">Shot</span></h1>
+        <p class="tagline">Góc đẹp trong một chạm — Smart framing &amp; skin-safe photo app</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <p><strong>QLS Shot</strong> (<code>com.qls.shot</code>) là ứng dụng chụp ảnh thông minh dành cho người thích chụp ảnh đẹp nhưng không cần học thuật ngữ nhiếp ảnh phức tạp. Toàn bộ ảnh chụp, gợi ý khung, tách viền dáng và chỉnh màu đều được xử lý <strong>100% trực tiếp trên thiết bị</strong>.</p>
+      <div class="grid">
+        <div class="pill-card">
+          <strong>14 Khung bố cục</strong>
+          Lưới 3:4, đường dẫn, tỷ lệ vàng và thẻ giải thích trực quan ngay trên khung ngắm.
+        </div>
+        <div class="pill-card">
+          <strong>28+ Mẫu tạo dáng</strong>
+          Chỉ dẫn dễ hiểu cho cả người chụp và người mẫu, kèm tách viền dáng từ ảnh mẫu.
+        </div>
+        <div class="pill-card">
+          <strong>Chỉnh màu giữ da</strong>
+          Khử xám, làm sáng dịu và học màu từ ảnh yêu thích trong khi giữ tông da tự nhiên.
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="PRIVACY_POLICY.html">Chính sách bảo mật / Privacy Policy</a>
+        <a class="btn btn-secondary" href="mailto:nguyenhaisy@gmail.com">Liên hệ hỗ trợ</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <p style="margin:0;"><strong>English summary:</strong> QLS Shot helps anyone frame balanced photos, follow simple pose templates, and polish portraits with skin-safe colors — all <strong>100% on-device</strong> with no servers storing your photos, no user accounts, and no ads.</p>
+    </section>
+
+    <footer>
+      Hỗ trợ &amp; Liên hệ / Contact: <a class="inline" href="mailto:nguyenhaisy@gmail.com">nguyenhaisy@gmail.com</a> · © QLS Shot
+    </footer>
+  </main>
+</body>
+</html>
